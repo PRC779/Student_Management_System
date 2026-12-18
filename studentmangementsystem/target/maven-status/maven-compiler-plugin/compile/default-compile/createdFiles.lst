@@ -1,0 +1,6 @@
+com\studentmangementsystem\studentmangementsystem\StudentmangementsystemApplication.class
+com\studentmangementsystem\studentmangementsystem\studentmanagement\entity\student.class
+com\studentmangementsystem\studentmangementsystem\studentmanagement\stdservice\stdservice.class
+com\studentmangementsystem\studentmangementsystem\studentmanagement\Controller\controller.class
+com\studentmangementsystem\studentmangementsystem\studentmanagement\serviceimpl\serviceimpl.class
+com\studentmangementsystem\studentmangementsystem\studentmanagement\repo\stdrepo.class
